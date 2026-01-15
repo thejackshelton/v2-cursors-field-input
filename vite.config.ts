@@ -46,6 +46,10 @@ export default defineConfig(({ command, mode }): UserConfig => {
     //       }
     //     : undefined,
 
+    ssr: {
+			noExternal: Object.keys(devDependencies),
+			external: Object.keys(dependencies),
+		},
     server: {
       headers: {
         // Don't cache the server response in dev mode

@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@eslint/js": "latest",
-    "@qwik.dev/core": "^2.0.0-beta.17",
+    "@qwik.dev/core": "https://pkg.pr.new/QwikDev/qwik/@qwik.dev/core@8245",
     "@qwik.dev/router": "^2.0.0-beta.17",
     "@types/node": "24.3.0",
     "eslint": "9.33.0",
